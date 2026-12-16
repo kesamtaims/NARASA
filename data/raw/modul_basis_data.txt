@@ -1,0 +1,7 @@
+SUMBER: Modul Basis Data, Bab 5: Normalisasi
+TOPIK: Basis Data
+
+Normalisasi adalah proses menata struktur tabel untuk mengurangi duplikasi data dan menghindari anomali insert, update, dan delete.
+Bentuk normal pertama (1NF) mewajibkan setiap kolom bernilai atomik dan tidak ada kelompok data berulang dalam satu baris.
+Bentuk normal kedua (2NF) mensyaratkan tabel sudah 1NF dan setiap atribut non-kunci bergantung penuh pada seluruh primary key.
+Bentuk normal ketiga (3NF) mensyaratkan tidak ada ketergantungan transitif, yaitu atribut non-kunci tidak boleh bergantung pada atribut non-kunci lain.

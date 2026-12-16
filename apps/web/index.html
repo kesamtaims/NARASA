@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NARASA</title>
+<script>document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="logo"><span class="mark">N</span><div><b>NARASA</b><small>Neural Academic Study Assistant</small></div></div>
+    <nav id="tabs">
+      <button class="tab on" data-t="dash">Dashboard</button>
+      <button class="tab" data-t="chat">Chat Belajar</button>
+      <button class="tab" data-t="quiz">Kuis</button>
+      <button class="tab" data-t="plan">Study Planner</button>
+      <button class="tab" data-t="roadmap">Roadmap</button>
+      <button class="tab" data-t="audit">Audit Log</button>
+    </nav>
+    <div class="side-foot">
+      <label>Peran pengguna
+        <select id="role"><option value="mahasiswa">Mahasiswa</option><option value="dosen">Dosen</option><option value="admin">Admin</option></select>
+      </label>
+      <button id="theme">Ganti tema terang/gelap</button>
+    </div>
+  </aside>
+
+  <main>
+    <header class="top">
+      <div><h1 id="title">Dashboard</h1><p id="sub"></p></div>
+      <span class="mode" id="mode">memeriksa...</span>
+    </header>
+
+    <section class="pane" id="chat">
+      <div class="hero"><h2>Belajar dari materimu sendiri</h2><p>Setiap jawaban disertai sumber dan tingkat keyakinan. Kalau materinya tidak ada, NARASA jujur tidak menjawab.</p><div class="chips" id="chips"></div></div>
+      <div class="card">
+        <div class="matbar" id="matbar"></div>
+        <div class="msgs" id="msgs"></div>
+        <div class="bar">
+          <button class="attach" id="attach" title="Lampirkan PDF, PPTX, TXT, atau MD" aria-label="Lampirkan file"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg></button>
+          <input type="file" id="file" multiple accept=".pdf,.pptx,.txt,.md" hidden>
+          <input type="text" id="q" placeholder="Tanyakan sesuatu, atau lampirkan PDF/PPTX dengan tombol klip...">
+          <button class="btn" id="go">Kirim</button>
+        </div>
+        <p class="note" style="margin:8px 0 0">Bisa melampirkan banyak file, berkali-kali. Seret file ke area chat juga bisa. Kuis dari file membutuhkan API key Claude.</p>
+      </div>
+    </section>
+
+    <section class="pane" id="quiz"><div class="card">
+      <div class="grid"><div><label>Topik</label><select id="qt"></select></div>
+      <div><label>Tingkat</label><select id="ql"><option>mudah</option><option selected>sedang</option><option>sulit</option></select></div></div>
+      <button class="btn" id="qgo">Buat kuis</button><div id="qout" style="margin-top:20px"></div>
+    </div></section>
+
+    <section class="pane" id="plan"><div class="card">
+      <div class="grid"><div><label>Topik</label><div id="pt"></div></div>
+      <div><label>Jumlah hari</label><select id="pd"><option>3</option><option selected>5</option><option>7</option></select></div>
+      <div><label>Waktu per hari</label><select id="pm"><option value="30">30 menit</option><option value="60" selected>60 menit</option><option value="90">90 menit</option></select></div></div>
+      <button class="btn" id="pgo">Buat rencana belajar</button><div id="pout"></div>
+    </div></section>
+
+    <section class="pane" id="roadmap"><div class="card">
+      <div class="grid"><div><label>Tujuan belajar</label><input type="text" id="rg" placeholder="mis. memahami dasar machine learning"></div>
+      <div><label>Level awal</label><select id="rl"><option>pemula</option><option>menengah</option></select></div></div>
+      <button class="btn" id="rgo">Susun roadmap</button><div id="rout"></div>
+    </div></section>
+
+    <section class="pane on" id="dash"><div id="dout"></div></section>
+
+    <section class="pane" id="audit"><div class="card">
+      <div class="bar" style="margin:0 0 12px"><button class="btn ghost" id="ar">Muat log</button><button class="btn ghost" id="ac">Unduh CSV</button></div>
+      <div id="aout" class="note">Pilih peran Admin di panel kiri, lalu klik Muat log.</div>
+    </div></section>
+  </main>
+</div>
+<div class="timer" id="timer" hidden><div><small class="tt"></small><b class="tc"></b><div class="tp"><i></i></div></div><button id="tstop">Berhenti</button></div>
+<aside id="drawer"><div class="dr-head"><b>Sumber rujukan</b><button id="dx" aria-label="Tutup">×</button></div><div id="dbody"></div></aside>
+<script src="app.js"></script>
+</body>
+</html>

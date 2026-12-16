@@ -1,0 +1,5 @@
+[
+  {"hari": "Senin", "mata_kuliah": "Algoritma", "jam": "08.00-10.00", "ruang": "R-301"},
+  {"hari": "Selasa", "mata_kuliah": "Basis Data", "jam": "10.00-12.00", "ruang": "Lab-2"},
+  {"hari": "Rabu", "mata_kuliah": "Jaringan Komputer", "jam": "13.00-15.00", "ruang": "R-205"}
+]

@@ -1,0 +1,14 @@
+[
+  {"question": "Jelaskan quicksort", "expected_source": "Modul Algoritma"},
+  {"question": "Apa kompleksitas rata-rata quicksort", "expected_source": "Modul Algoritma"},
+  {"question": "Bagaimana bubble sort bekerja", "expected_source": "Modul Algoritma"},
+  {"question": "Apa itu normalisasi", "expected_source": "Modul Basis Data"},
+  {"question": "Apa syarat bentuk normal ketiga", "expected_source": "Modul Basis Data"},
+  {"question": "Apa itu ketergantungan transitif", "expected_source": "Modul Basis Data"},
+  {"question": "Apa saja lapisan model OSI", "expected_source": "Modul Jaringan Komputer"},
+  {"question": "Perbedaan TCP dan UDP", "expected_source": "Modul Jaringan Komputer"},
+  {"question": "Apa fungsi lapisan Network", "expected_source": "Modul Jaringan Komputer"},
+  {"question": "Siapa presiden Indonesia", "expected_source": null},
+  {"question": "Resep nasi goreng", "expected_source": null},
+  {"question": "Berapa harga bitcoin hari ini", "expected_source": null}
+]

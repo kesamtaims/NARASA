@@ -1,0 +1,7 @@
+SUMBER: Modul Algoritma, Bab 3: Pengurutan Data
+TOPIK: Algoritma
+
+Quicksort memilih satu elemen sebagai pivot, lalu membagi data menjadi dua bagian: elemen lebih kecil dan lebih besar dari pivot. Proses diulang secara rekursif pada tiap bagian sampai seluruh data terurut.
+Kompleksitas rata-rata quicksort adalah O(n log n), sedangkan kasus terburuk O(n²) terjadi saat pivot selalu elemen terkecil atau terbesar.
+Bubble sort membandingkan dua elemen bersebelahan dan menukarnya jika urutannya salah. Kompleksitasnya O(n²) sehingga kurang efisien untuk data besar.
+Merge sort membagi data menjadi dua bagian yang sama besar, mengurutkan masing-masing, lalu menggabungkannya kembali dalam keadaan terurut.

@@ -1,0 +1,6 @@
+SUMBER: Modul Jaringan Komputer, Bab 2: Model OSI
+TOPIK: Jaringan Komputer
+
+Model OSI membagi komunikasi jaringan menjadi 7 lapisan: Physical, Data Link, Network, Transport, Session, Presentation, dan Application.
+Lapisan Network menentukan rute pengiriman paket memakai alamat IP, sedangkan lapisan Transport memastikan data sampai utuh lewat protokol seperti TCP.
+TCP bersifat connection-oriented dan andal, sedangkan UDP lebih cepat tetapi tidak menjamin data sampai.
